@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="iPhoneMall Kenya — real iPhone listings, Kenya-wide delivery and WhatsApp ordering.">
+  <meta name="theme-color" content="#0b0d10">
+  <title>iPhoneMall Kenya | Shop iPhones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">🇰🇪 Kenya-wide delivery <span>•</span> M-Pesa available <span>•</span> WhatsApp support</div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="iPhoneMall Kenya home"><span class="brandMark"></span><span>iPhone<span class="accent">Mall</span></span></a>
+    <div class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Search iPhone 17, 256GB..." aria-label="Search iPhones"></div>
+    <nav>
+      <a href="#phones">Shop</a>
+      <a href="#how">How it works</a>
+      <a class="waNav" href="https://wa.me/254725358095?text=Hi%20iPhoneMall%2C%20I%20need%20help%20choosing%20an%20iPhone." target="_blank" rel="noopener">WhatsApp</a>
+      <button id="cartBtn" class="cartBtn" aria-label="Open cart">Cart <b id="cartCount">0</b></button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="heroCopy">
+        <div class="eyebrow">IPHONE MALL KENYA · REAL LISTING PHOTOS</div>
+        <h1>Find your next <span>iPhone.</span></h1>
+        <p>Browse real shop listing photos, choose your storage option, then enter complete delivery details before confirming payment.</p>
+        <div class="heroOffer">
+          <div><small>FEATURED</small><strong id="heroModel">iPhone 17 Pro Max</strong><span id="heroStorage">256GB – 512GB · Cosmic Orange</span></div>
+          <b id="heroPrice">From KSh 95,000</b>
+        </div>
+        <div class="actions"><button id="buyHero" class="primary">View featured iPhone</button><button id="shopNow" class="outline">Shop all iPhones</button></div>
+        <div class="trust"><span>✓ Real supplied photos</span><span>✓ Kenya-wide delivery</span><span>✓ Confirm before M-Pesa</span></div>
+      </div>
+
+      <div class="heroStage" aria-label="Automatic real iPhone product slideshow">
+        <div class="heroSlide active"><img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-cosmicorange-202509?wid=1200&hei=1200&fmt=png-alpha" alt="Real Apple iPhone 17 Pro Max Cosmic Orange product image"></div>
+        <div class="heroSlide"><img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-model-unselect-gallery-1-202409?wid=1200&hei=675&fmt=webp&qlt=90" alt="Real Apple iPhone 16 product image"></div>
+        <div class="heroSlide"><img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-model-unselect-gallery-2-202309_GEO_US?wid=1200&hei=675&fmt=p-jpg&qlt=80&.v=1692925254305" alt="Real Apple iPhone 15 product image"></div>
+        <div class="heroSlide"><img src="assets/iphone14.jpg" alt="Real Apple iPhone 14 product image"></div>
+        <div class="heroSlide"><img src="assets/iphone13.jpg" alt="Real Apple iPhone 13 product image"></div>
+        <div class="heroSlide"><img src="assets/iphone12.jpg" alt="Real Apple iPhone 12 product image"></div>
+        <div class="heroSlide"><img src="assets/iphone11pm.jpg" alt="Real Apple iPhone 11 Pro Max product image"></div>
+        <div class="heroSlide"><img src="assets/iphone-xsmax.jpg" alt="Real Apple iPhone XS Max product image"></div>
+        <div class="heroOverlay"><small>REAL SHOP PHOTO</small><b id="heroOverlayModel">iPhone 17 Pro Max</b><span id="heroOverlayStorage">256GB – 512GB</span></div>
+        <button id="heroPrev" class="heroArrow prev" aria-label="Previous hero image">‹</button>
+        <button id="heroNext" class="heroArrow next" aria-label="Next hero image">›</button>
+        <div id="heroDots" class="dots"></div>
+        <div class="autoBadge">AUTO • 4.5s</div>
+      </div>
+    </section>
+
+    <section class="quickTrust" aria-label="Shop benefits">
+      <div><b>01</b><span><strong>Real photos</strong>Uses your supplied shop photos — no cartoon replacements.</span></div>
+      <div><b>02</b><span><strong>Storage choices</strong>17/16: 256–512GB · 15/14: 128–256GB.</span></div>
+      <div><b>03</b><span><strong>Detailed delivery</strong>County, town, area, street and landmark.</span></div>
+      <div><b>04</b><span><strong>Confirm before paying</strong>Review delivery details and contact WhatsApp first.</span></div>
+    </section>
+
+    <section class="collection" id="phones">
+      <div class="sectionHead">
+        <div><small>OUR COLLECTION</small><h2>Shop iPhones</h2><p>Select a model, choose storage in Details, and confirm the final price before payment.</p></div>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="active" data-filter="all">All</button><button data-filter="deal">Deals</button><button data-filter="new">New</button>
+        </div>
+      </div>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section class="confidence">
+      <div><small>DELIVERY FIRST</small><h2>Give the rider enough information.</h2><p>Before payment, the checkout collects your county, town/city, area or estate, street, landmark and optional building details. You can also use your browser's current-location button.</p></div>
+      <a class="secondary" href="https://wa.me/254725358095?text=Hi%20iPhoneMall%2C%20I%20want%20help%20with%20delivery%20details%20before%20ordering." target="_blank" rel="noopener">Ask about delivery</a>
+    </section>
+
+    <section class="how" id="how">
+      <div class="sectionHead"><div><small>HOW IT WORKS</small><h2>From selection to delivery.</h2></div></div>
+      <div class="steps">
+        <div><b>1</b><h3>Choose your iPhone</h3><p>Browse the real supplied photos and open Details to select the storage option you want.</p></div>
+        <div><b>2</b><h3>Fill delivery details</h3><p>Enter customer information plus county, town, area, street, landmark and any useful delivery instructions.</p></div>
+        <div><b>3</b><h3>Confirm before M-Pesa</h3><p>Review everything, contact the official WhatsApp number and confirm stock, final storage price and payment instructions.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="productModal" class="modal"><div class="panel"><button class="close" data-close aria-label="Close">×</button><div id="productDetail"></div></div></div>
+
+  <div id="cartModal" class="modal"><div class="panel"><button class="close" data-close aria-label="Close">×</button><div class="modalHead"><div><small>YOUR SELECTION</small><h2>Your Cart</h2></div></div><div id="cartItems"></div><div class="cartTotal"><span>Total listed amount</span><b id="cartTotal">KSh 0</b></div><p class="cartNote">Storage options can have different final prices. Confirm the final amount with the shop before payment.</p><button id="checkoutCart" class="primary full">Continue to checkout</button></div></div>
+
+  <div id="checkoutModal" class="modal"><div class="panel checkout"><button class="close" data-close aria-label="Close">×</button><div class="stepbar"><span id="step1" class="on">1 · Customer</span><span id="step2">2 · Delivery</span><span id="step3">3 · Confirm & pay</span></div><div id="checkoutBody"></div></div></div>
+
+  <button id="helpFab" class="helpFab" aria-label="Open iPhoneMall help">?</button>
+  <div id="helpBox" class="helpBox" aria-live="polite"><div class="helpHead">iPhoneMall Help <button id="closeHelp" aria-label="Close help">×</button></div><div id="helpText" class="helpBody">Ask about storage, prices, delivery, cart or M-Pesa payment steps.</div><div class="helpInput"><input id="helpInput" placeholder="Ask a question..."><button id="helpSend" aria-label="Send question">→</button></div></div>
+  <div id="toast" class="toast"></div>
+
+  <footer>
+    <div class="footerMain"><div><a class="brand footerBrand" href="#top"><span class="brandMark"></span><span>iPhone<span class="accent">Mall</span></span></a><p>iPhones · Kenya-wide delivery · WhatsApp support.</p></div><div><b>Shop</b><a href="#phones">All iPhones</a><a href="#how">How it works</a></div><div><b>Contact</b><a href="https://wa.me/254725358095" target="_blank" rel="noopener">WhatsApp</a><span>Kenya</span></div></div>
+    <div class="footerBottom">© 2026 iPhoneMall Kenya · Real listing photos supplied by the shop. Confirm stock, condition and final storage price before payment.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
